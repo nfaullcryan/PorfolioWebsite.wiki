@@ -21,4 +21,4 @@ We have gone with a standard grid layout throughout the entire site, this is bec
 Navigation is fairly simple with the home page and nav being standard, but other elements are implemented so that the website flows well while looking through the pages. All work images bring a pop-up window to the front and showcases that specific artwork and the artist who did it. After you have looked at the artwork you can click on the user to look at every single individual piece of art that person has uploaded for easy access to all forms of media on the site.
 
 ## Interaction Design
-
+The interaction within the website has to be fluent and clean to showcase the art effectively for the students. WE can do this by having a hover function over the images so that it adds interactivity and eye-catching elements to not only the website but the students work.
