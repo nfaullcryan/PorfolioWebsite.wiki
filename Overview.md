@@ -16,6 +16,9 @@ We will be following the SAE style guide with some minor adjustments (all of whi
 
 # Web Design
 ## Layout
+We have gone with a standard grid layout throughout the entire site, this is because it showcases the work well and effectively and gives a structure for the eye to follow.
 ## Navigation
+Navigation is fairly simple with the home page and nav being standard, but other elements are implemented so that the website flows well while looking through the pages. All work images bring a pop-up window to the front and showcases that specific artwork and the artist who did it. After you have looked at the artwork you can click on the user to look at every single individual piece of art that person has uploaded for easy access to all forms of media on the site.
+
 ## Interaction Design
 
